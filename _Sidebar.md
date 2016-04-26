@@ -3,3 +3,4 @@
     * [Роли и Исполнители](https://github.com/khasang/ClothesForecast/wiki/Роли-и-Исполнители)
     * [User Stories](https://github.com/khasang/ClothesForecast/wiki/User-Stories)
     * [RoadMap](https://github.com/khasang/ClothesForecast/wiki/RoadMap)
+    * [Scetches](https://github.com/khasang/ClothesForecast/wiki/Sketches)
